@@ -1,0 +1,8 @@
+# Files regenerated every time the notebook runs (curated copies live in screenshots/)
+/*.png
+bike_sharing_final.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
